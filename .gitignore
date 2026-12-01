@@ -1,4 +1,4 @@
-# Local AI tool directories
+# Local tool settings
 /.agents/
 /.claude/
 /.codex/
@@ -12,3 +12,6 @@
 /.airflow/
 /.playwright/
 __pycache__/
+.ipynb_checkpoints/
+.DS_Store
+/data/*.sqlite3-*

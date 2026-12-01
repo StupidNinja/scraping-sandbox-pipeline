@@ -1,0 +1,17 @@
+Airflow 3.4.0 — extract from the verified live catalog run (timestamps in UTC)
+Command: airflow dags test scraping_sandbox --dagfile-path dags/scraping_sandbox.py
+
+2026-12-01T12:57:54.210319Z [info     ] [DAG TEST] starting task_id=scrape map_index=-1 [airflow.sdk.definitions.dag] loc=dag.py:1540
+2026-12-01T12:58:12.203143Z [info     ] Found 240 product links        [pipeline] loc=pipeline.py:41
+2026-12-01T12:58:32.939111Z [info     ] Scraped 240 product cards      [pipeline] loc=pipeline.py:85
+2026-12-01T12:58:32.996122Z [info     ] Task instance state updated    [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a231af-7896-7ad7-9a76-e97cc61378b4 loc=task_instances.py:722 new_state=success rows_affected=1 ti_id=01a231ae-e0e9-7a25-9f72-666845c0d2d2
+2026-12-01T12:58:33.002659Z [info     ] [DAG TEST] end task task_id=scrape map_index=-1 [airflow.sdk.definitions.dag] loc=dag.py:1613
+2026-12-01T12:58:33.006999Z [info     ] [DAG TEST] starting task_id=clean map_index=-1 [airflow.sdk.definitions.dag] loc=dag.py:1540
+2026-12-01T12:58:33.112501Z [info     ] Cleaned 240 records into 240 unique products [pipeline] loc=pipeline.py:135
+2026-12-01T12:58:33.134384Z [info     ] Task instance state updated    [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a231af-7929-74dc-a618-d09e0f35b4fd loc=task_instances.py:722 new_state=success rows_affected=1 ti_id=01a231ae-e0ea-7921-a900-638b5b6c2106
+2026-12-01T12:58:33.177421Z [info     ] [DAG TEST] end task task_id=clean map_index=-1 [airflow.sdk.definitions.dag] loc=dag.py:1613
+2026-12-01T12:58:33.180984Z [info     ] [DAG TEST] starting task_id=load map_index=-1 [airflow.sdk.definitions.dag] loc=dag.py:1540
+2026-12-01T12:58:33.233443Z [info     ] Loaded 240 records into data/products.sqlite3. Database now contains 240 products [pipeline] loc=pipeline.py:167
+2026-12-01T12:58:33.245662Z [info     ] Task instance state updated    [airflow.api_fastapi.execution_api.routes.task_instances] correlation_id=01a231af-7999-7ce2-adaa-4d8ca0458b50 loc=task_instances.py:722 new_state=success rows_affected=1 ti_id=01a231ae-e0eb-788a-87d5-1229797ce00c
+2026-12-01T12:58:33.263074Z [info     ] [DAG TEST] end task task_id=load map_index=-1 [airflow.sdk.definitions.dag] loc=dag.py:1613
+2026-12-01T12:58:33.265048Z [info     ] DagRun Finished: dag_id=scraping_sandbox, logical_date=2026-12-01 12:57:53.598689+00:00, run_id=manual__2026-12-01T12:57:54.117895+00:00, run_start_date=2026-12-01 12:57:54.142278+00:00, run_end_date=2026-12-01 12:58:33.264675+00:00, run_duration=39.122397, state=success, run_type=manual, data_interval_start=2026-12-01 12:57:53.598689+00:00, data_interval_end=2026-12-01 12:57:53.598689+00:00, [airflow.models.dagrun.DagRun] loc=dagrun.py:1449
