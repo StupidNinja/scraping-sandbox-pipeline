@@ -1,0 +1,3 @@
+# Install with the official Airflow constraints for your Python minor version.
+apache-airflow==3.4.0
+playwright==1.65.2

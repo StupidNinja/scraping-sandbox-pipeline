@@ -1,0 +1,14 @@
+# Local AI tool directories
+/.agents/
+/.claude/
+/.codex/
+/.cursor/
+/.gemini/
+/.opencode/
+/.windsurf/
+
+# Local Python, browser, and Airflow runtime
+/.venv/
+/.airflow/
+/.playwright/
+__pycache__/
